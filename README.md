@@ -86,3 +86,5 @@ m := sshx.NewMachine("host",
 ```
 
 ## License
+
+MIT License - see [LICENSE](LICENSE) file for details.
